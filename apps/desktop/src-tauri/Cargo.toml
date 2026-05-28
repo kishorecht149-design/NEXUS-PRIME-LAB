@@ -1,0 +1,21 @@
+[package]
+name = "nexus-desktop-app"
+version = "0.2.0"
+description = "NEXUS Desktop System Execution Shell"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2.1", features = [] }
+
+[dependencies]
+tauri = { version = "2.1", features = ["devtools"] }
+serde = { version = "1.0.204", features = ["derive"] }
+serde_json = "1.0.120"
+tokio = { version = "1.38.0", features = ["full"] }
+once_cell = "1.19.0"
+nexus-circuit-solver = { path = "../../../crates/circuit-solver" }
+nexus-engineering-core = { path = "../../../crates/engineering-core" }
+
+[features]
+default = []
+custom-protocol = ["tauri/custom-protocol"]

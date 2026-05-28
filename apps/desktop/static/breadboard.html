@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXUS LAB • Breadboard</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand"><img class="brand-image" src="./assets/nexus-logo.png" alt="NEXUS logo" /></div>
+        <nav class="worktabs">
+          <a class="tab" href="./index.html">Dashboard</a>
+          <a class="tab" href="./schematic.html">Schematic</a>
+          <a class="tab active" href="./breadboard.html">Breadboard</a>
+          <a class="tab" href="./pcb-layout.html">PCB Layout</a>
+          <a class="tab" href="./code.html">Code</a>
+          <a class="tab" href="./simulation.html">Simulation</a>
+          <a class="tab" href="./telemetry.html">Telemetry</a>
+          <a class="tab" href="./robotics.html">Robotics</a>
+          <a class="tab" href="./iot.html">IoT</a>
+          <a class="tab" href="./copilot.html">AI Copilot</a>
+        </nav>
+        <div class="status-group"><button class="run-button">Preview</button><div class="run-status"><span class="dot"></span>Layout Ready</div></div>
+      </header>
+      <div class="workspace">
+        <aside class="left-rail">
+          <div class="rail-brand"><img class="rail-brand-image" src="./assets/nexus-logo.png" alt="NEXUS mark" /></div>
+          <a class="rail-item" href="./index.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg></span><span>Home</span></a>
+          <a class="rail-item" href="./schematic.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16v14H4z"/><path d="M9 5v14M4 10h16"/></svg></span><span>Schematic</span></a>
+          <a class="rail-item active" href="./breadboard.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span>Breadboard</span></a>
+          <a class="rail-item" href="./pcb-layout.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M5 5h14v14H5z"/><path d="M8 8h2v2H8zM14 8h2v2h-2zM8 14h2v2H8zM14 14h2v2h-2z"/></svg></span><span>PCB</span></a>
+        </aside>
+        <main class="canvas focused-grid">
+          <section class="panel explorer-panel">
+            <div class="panel-header"><div><h3>Prototype Parts</h3><p>Physical modules</p></div></div>
+            <div class="toolstrip"><span class="status-chip">Board: Full Size</span><span class="status-chip">Scale: 1:1</span></div>
+            <div class="list">
+              <div class="list-row"><span>Controller Board</span><span>Available</span></div>
+              <div class="list-row"><span>Motor Driver</span><span>Available</span></div>
+              <div class="list-row"><span>Ultrasonic Sensor</span><span>Available</span></div>
+              <div class="list-row"><span>Display Module</span><span>Available</span></div>
+            </div>
+          </section>
+          <section class="panel main-work-panel">
+            <div class="panel-header"><div><h3>Breadboard View</h3><p>Focused physical layout workspace</p></div></div>
+            <div class="toolstrip"><span class="status-chip">Placement: Manual</span><span class="status-chip">Ruler: mm</span><span class="status-chip">Snap: 2.54 mm</span><span class="status-chip">Collision: On</span></div>
+            <div class="breadboard-scene full">
+              <div class="board"></div>
+              <div class="module blue one"></div>
+              <div class="module dark two"></div>
+              <div class="module blue three"></div>
+              <div class="module red four"></div>
+              <div class="module gold five"></div>
+              <div class="module gray six"></div>
+            </div>
+          </section>
+          <section class="panel inspector-panel">
+            <div class="panel-header"><div><h3>Assembly Inspector</h3><p>Part placement context</p></div></div>
+            <div class="property-grid">
+              <div class="property-row active"><span>Selected</span><strong>ESP32 DevKit</strong></div>
+              <div class="property-row"><span>Origin</span><strong>X 44.40 / Y 21.10</strong></div>
+              <div class="property-row"><span>Rotation</span><strong>0 deg</strong></div>
+            </div>
+            <div class="inspector-list">
+              <div class="inspector-row"><span>Snap Grid</span><strong>Enabled</strong></div>
+              <div class="inspector-row"><span>Jumper State</span><strong>Editable</strong></div>
+              <div class="inspector-row"><span>Collision Check</span><strong>Ready</strong></div>
+              <div class="inspector-row"><span>Power Rail</span><strong>Unassigned</strong></div>
+            </div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>Wiring Notes</h3><p>Connection planning</p></div></div>
+            <div class="console">
+              <div>[PLACE] ESP32 anchor locked to center trench.</div>
+              <div>[WIRE] No verified jumper route yet.</div>
+              <div>[POWER] No rail assignment committed.</div>
+            </div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>Build Readiness</h3><p>Prototype validation</p></div></div>
+            <div class="console">
+              <div>Waiting for wiring verification.</div>
+              <div>Waiting for power rail assignment.</div>
+            </div>
+          </section>
+        </main>
+      </div>
+      <footer class="dock">
+        <a class="dock-item" href="./index.html">Dashboard</a>
+        <a class="dock-item" href="./schematic.html">Schematic</a>
+        <a class="dock-item active" href="./breadboard.html">Breadboard</a>
+        <a class="dock-item" href="./pcb-layout.html">PCB Layout</a>
+        <a class="dock-item" href="./simulation.html">Simulation</a>
+        <a class="dock-item" href="./telemetry.html">Telemetry</a>
+        <a class="dock-item" href="./robotics.html">Robotics</a>
+        <a class="dock-item" href="./iot.html">IoT</a>
+        <a class="dock-item" href="./code.html">Code</a>
+        <a class="dock-item" href="./copilot.html">AI Copilot</a>
+      </footer>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

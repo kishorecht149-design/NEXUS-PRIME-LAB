@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXUS LAB • Robotics</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand"><img class="brand-image" src="./assets/nexus-logo.png" alt="NEXUS logo" /></div>
+        <nav class="worktabs">
+          <a class="tab" href="./index.html">Dashboard</a>
+          <a class="tab" href="./schematic.html">Schematic</a>
+          <a class="tab" href="./breadboard.html">Breadboard</a>
+          <a class="tab" href="./pcb-layout.html">PCB Layout</a>
+          <a class="tab" href="./code.html">Code</a>
+          <a class="tab" href="./simulation.html">Simulation</a>
+          <a class="tab" href="./telemetry.html">Telemetry</a>
+          <a class="tab active" href="./robotics.html">Robotics</a>
+          <a class="tab" href="./iot.html">IoT</a>
+          <a class="tab" href="./copilot.html">AI Copilot</a>
+        </nav>
+        <div class="status-group"><button class="run-button">Plan Path</button><div class="run-status"><span class="dot"></span>Motion Ready</div></div>
+      </header>
+      <div class="workspace">
+        <aside class="left-rail">
+          <div class="rail-brand"><img class="rail-brand-image" src="./assets/nexus-logo.png" alt="NEXUS mark" /></div>
+          <a class="rail-item" href="./index.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg></span><span>Home</span></a>
+          <a class="rail-item active" href="./robotics.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="7" r="2.5"/><path d="M7 20v-5l2.5-2 2.5 2 2.5-2L17 15v5"/><path d="M4 11h4M16 11h4"/></svg></span><span>Robotics</span></a>
+          <a class="rail-item" href="./simulation.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 18h4l3-8 4 6 2-4h3"/><path d="M4 6h16"/></svg></span><span>Simulation</span></a>
+          <a class="rail-item" href="./telemetry.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 12h3l2-6 4 12 2-6h7"/></svg></span><span>Telemetry</span></a>
+        </aside>
+        <main class="canvas focused-grid">
+          <section class="panel main-work-panel span-two">
+            <div class="panel-header"><div><h3>Robotics Control</h3><p>Motion and kinematics workspace</p></div></div>
+            <div class="toolstrip"><span class="status-chip">Frame: base_link</span><span class="status-chip">Planner: Idle</span><span class="status-chip">Mode: Joint Space</span><span class="status-chip">Loop: 500 Hz</span></div>
+            <div class="sim-stage robotics-stage">
+              <div class="sim-grid"></div>
+              <div class="robot-base"></div>
+              <div class="robot-link link-a"></div>
+              <div class="robot-link link-b"></div>
+              <div class="robot-link link-c"></div>
+            </div>
+          </section>
+          <section class="panel inspector-panel">
+            <div class="panel-header"><div><h3>Joint State</h3><p>Actuator supervision</p></div></div>
+            <div class="property-grid">
+              <div class="property-row active"><span>Robot</span><strong>6-DOF Arm</strong></div>
+              <div class="property-row"><span>Payload</span><strong>0.00 kg</strong></div>
+              <div class="property-row"><span>End Effector</span><strong>None</strong></div>
+            </div>
+            <div class="inspector-list">
+              <div class="inspector-row"><span>Servo Bus</span><strong>Waiting</strong></div>
+              <div class="inspector-row"><span>Localization</span><strong>Standby</strong></div>
+              <div class="inspector-row"><span>SLAM</span><strong>Standby</strong></div>
+              <div class="inspector-row"><span>Collision Scene</span><strong>Detached</strong></div>
+            </div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>Path Queue</h3><p>Command stream</p></div></div>
+            <div class="console"><div>[QUEUE] No trajectory loaded.</div><div>[QUEUE] No motion program active.</div><div>[QUEUE] No waypoint frame selected.</div></div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>Diagnostics</h3><p>Robot runtime</p></div></div>
+            <div class="console"><div>[DIAG] No actuator alarm.</div><div>[DIAG] No sensor packet loss detected.</div><div>[DIAG] No torque estimate available.</div></div>
+          </section>
+        </main>
+      </div>
+      <footer class="dock">
+        <a class="dock-item" href="./index.html">Dashboard</a>
+        <a class="dock-item" href="./schematic.html">Schematic</a>
+        <a class="dock-item" href="./breadboard.html">Breadboard</a>
+        <a class="dock-item" href="./pcb-layout.html">PCB Layout</a>
+        <a class="dock-item" href="./simulation.html">Simulation</a>
+        <a class="dock-item" href="./telemetry.html">Telemetry</a>
+        <a class="dock-item active" href="./robotics.html">Robotics</a>
+        <a class="dock-item" href="./iot.html">IoT</a>
+        <a class="dock-item" href="./code.html">Code</a>
+        <a class="dock-item" href="./copilot.html">AI Copilot</a>
+      </footer>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXUS LAB • Code</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand"><img class="brand-image" src="./assets/nexus-logo.png" alt="NEXUS logo" /></div>
+        <nav class="worktabs">
+          <a class="tab" href="./index.html">Dashboard</a>
+          <a class="tab" href="./schematic.html">Schematic</a>
+          <a class="tab" href="./breadboard.html">Breadboard</a>
+          <a class="tab" href="./pcb-layout.html">PCB Layout</a>
+          <a class="tab active" href="./code.html">Code</a>
+          <a class="tab" href="./simulation.html">Simulation</a>
+          <a class="tab" href="./telemetry.html">Telemetry</a>
+          <a class="tab" href="./robotics.html">Robotics</a>
+          <a class="tab" href="./iot.html">IoT</a>
+          <a class="tab" href="./copilot.html">AI Copilot</a>
+        </nav>
+        <div class="status-group"><button class="run-button">Build</button><div class="run-status"><span class="dot"></span>Workspace Ready</div></div>
+      </header>
+      <div class="workspace">
+        <aside class="left-rail">
+          <div class="rail-brand"><img class="rail-brand-image" src="./assets/nexus-logo.png" alt="NEXUS mark" /></div>
+          <a class="rail-item" href="./index.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg></span><span>Home</span></a>
+          <a class="rail-item active" href="./code.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="m8 7 4-3 4 3"/><path d="M8 7v10h8V7"/><path d="M10 11h4M10 14h4"/></svg></span><span>Code</span></a>
+          <a class="rail-item" href="./telemetry.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 12h3l2-6 4 12 2-6h7"/></svg></span><span>Telemetry</span></a>
+          <a class="rail-item" href="./copilot.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 14.8 8.6 21 9.3l-4.6 4 1.4 6-5.8-3.3-5.8 3.3 1.4-6-4.6-4 6.2-.7z"/></svg></span><span>Copilot</span></a>
+        </aside>
+        <main class="canvas focused-grid">
+          <section class="panel explorer-panel">
+            <div class="panel-header"><div><h3>Workspace Files</h3><p>Firmware tree</p></div></div>
+            <div class="toolstrip"><span class="status-chip">Env: esp32dev</span><span class="status-chip">Mode: Debug</span></div>
+            <div class="tree">
+              <div class="tree-row active"><strong>src/main.cpp</strong><span>Source</span></div>
+              <div class="tree-row"><strong>include/telemetry.h</strong><span>Header</span></div>
+              <div class="tree-row"><strong>lib/drivers/</strong><span>Library</span></div>
+              <div class="tree-row"><strong>platformio.ini</strong><span>Config</span></div>
+            </div>
+          </section>
+          <section class="panel main-work-panel">
+            <div class="panel-header"><div><h3>Code Editor</h3><p>Focused firmware workspace</p></div></div>
+            <div class="toolstrip"><span class="status-chip">main.cpp</span><span class="status-chip">C++</span><span class="status-chip">Ln 15, Col 3</span><span class="status-chip">UTF-8</span></div>
+            <pre class="code-block full">#include &lt;Arduino.h&gt;
+#include "Wire.h"
+#include "MPU6050.h"
+
+MPU6050 imu;
+
+void setup() {
+  Serial.begin(115200);
+  Wire.begin();
+  imu.initialize();
+}
+
+void loop() {
+  auto data = imu.getMotion6();
+  delay(10);
+}</pre>
+          </section>
+          <section class="panel inspector-panel">
+            <div class="panel-header"><div><h3>Build Inspector</h3><p>Compile context</p></div></div>
+            <div class="property-grid">
+              <div class="property-row active"><span>Environment</span><strong>esp32dev</strong></div>
+              <div class="property-row"><span>Framework</span><strong>arduino</strong></div>
+              <div class="property-row"><span>Upload Port</span><strong>Unassigned</strong></div>
+            </div>
+            <div class="inspector-list">
+              <div class="inspector-row"><span>Target</span><strong>ESP32 DevKit V1</strong></div>
+              <div class="inspector-row"><span>Profile</span><strong>Debug</strong></div>
+              <div class="inspector-row"><span>Flash</span><strong>Standby</strong></div>
+              <div class="inspector-row"><span>Serial</span><strong>Waiting</strong></div>
+            </div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>Compiler Output</h3><p>Build terminal</p></div></div>
+            <div class="console"><div>[PIO] No build has been executed.</div><div>[PIO] Upload target idle.</div><div>[LINT] No diagnostics for active file.</div></div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>Serial Monitor</h3><p>Runtime console</p></div></div>
+            <div class="console"><div>[UART] No serial session attached.</div><div>[UART] No device output streaming.</div></div>
+          </section>
+        </main>
+      </div>
+      <footer class="dock">
+        <a class="dock-item" href="./index.html">Dashboard</a>
+        <a class="dock-item" href="./schematic.html">Schematic</a>
+        <a class="dock-item" href="./breadboard.html">Breadboard</a>
+        <a class="dock-item" href="./pcb-layout.html">PCB Layout</a>
+        <a class="dock-item" href="./simulation.html">Simulation</a>
+        <a class="dock-item" href="./telemetry.html">Telemetry</a>
+        <a class="dock-item" href="./robotics.html">Robotics</a>
+        <a class="dock-item" href="./iot.html">IoT</a>
+        <a class="dock-item active" href="./code.html">Code</a>
+        <a class="dock-item" href="./copilot.html">AI Copilot</a>
+      </footer>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

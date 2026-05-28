@@ -1,0 +1,20 @@
+{
+  "name": "@nexus/electronics-oscilloscope",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "@nexus/electronics-types": "workspace:*",
+    "react": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "rimraf": "^5.0.7",
+    "typescript": "^5.5.2"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@nexus/electronics-breadboard",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "@nexus/electronics-types": "workspace:*",
+    "@nexus/electronics-wiring": "workspace:*",
+    "@nexus/electronics-registry": "workspace:*"
+  },
+  "devDependencies": {
+    "rimraf": "^5.0.7",
+    "typescript": "^5.5.2"
+  }
+}

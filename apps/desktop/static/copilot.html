@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXUS LAB • AI Copilot</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand"><img class="brand-image" src="./assets/nexus-logo.png" alt="NEXUS logo" /></div>
+        <nav class="worktabs">
+          <a class="tab" href="./index.html">Dashboard</a>
+          <a class="tab" href="./schematic.html">Schematic</a>
+          <a class="tab" href="./breadboard.html">Breadboard</a>
+          <a class="tab" href="./pcb-layout.html">PCB Layout</a>
+          <a class="tab" href="./code.html">Code</a>
+          <a class="tab" href="./simulation.html">Simulation</a>
+          <a class="tab" href="./telemetry.html">Telemetry</a>
+          <a class="tab" href="./robotics.html">Robotics</a>
+          <a class="tab" href="./iot.html">IoT</a>
+          <a class="tab active" href="./copilot.html">AI Copilot</a>
+        </nav>
+        <div class="status-group"><button class="run-button">Analyze</button><div class="run-status"><span class="dot"></span>Copilot Ready</div></div>
+      </header>
+      <div class="workspace">
+        <aside class="left-rail">
+          <div class="rail-brand"><img class="rail-brand-image" src="./assets/nexus-logo.png" alt="NEXUS mark" /></div>
+          <a class="rail-item" href="./index.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg></span><span>Home</span></a>
+          <a class="rail-item active" href="./copilot.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 14.8 8.6 21 9.3l-4.6 4 1.4 6-5.8-3.3-5.8 3.3 1.4-6-4.6-4 6.2-.7z"/></svg></span><span>Copilot</span></a>
+          <a class="rail-item" href="./code.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="m8 7 4-3 4 3"/><path d="M8 7v10h8V7"/><path d="M10 11h4M10 14h4"/></svg></span><span>Code</span></a>
+          <a class="rail-item" href="./telemetry.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 12h3l2-6 4 12 2-6h7"/></svg></span><span>Telemetry</span></a>
+        </aside>
+        <main class="canvas copilot-grid">
+          <section class="panel main-work-panel span-two">
+            <div class="panel-header"><div><h3>AI Copilot</h3><p>Focused reasoning workspace</p></div><div class="panel-pills"><span class="pill active">Chat</span><span class="pill">Analyze</span><span class="pill">Generate</span></div></div>
+            <div class="toolstrip"><span class="status-chip">Model: Detached</span><span class="status-chip">Context: Codebase</span><span class="status-chip">Project: Robot Controller</span></div>
+            <div class="chat large">
+              <div class="message prompt">Request: derive a stable motor velocity loop for a two-wheel drive platform using an ESP32 target and external IMU feedback.</div>
+              <div class="message response">Static shell mode only. Live reasoning can attach project code, schematic nets, telemetry captures, and hardware manifests when the runtime bridge is active.</div>
+            </div>
+            <div class="chat-input">Ask anything...</div>
+          </section>
+          <section class="panel inspector-panel">
+            <div class="panel-header"><div><h3>Context Sources</h3><p>Reasoning inputs</p></div></div>
+            <div class="property-grid">
+              <div class="property-row active"><span>Reasoning Mode</span><strong>Engineering</strong></div>
+              <div class="property-row"><span>Units</span><strong>SI</strong></div>
+              <div class="property-row"><span>Solver</span><strong>Unavailable</strong></div>
+            </div>
+            <div class="inspector-list">
+              <div class="inspector-row"><span>Workspace</span><strong>Not Attached</strong></div>
+              <div class="inspector-row"><span>Schematic</span><strong>Unavailable</strong></div>
+              <div class="inspector-row"><span>Telemetry</span><strong>Unavailable</strong></div>
+              <div class="inspector-row"><span>Codebase</span><strong>Available</strong></div>
+            </div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>Agent Tasks</h3><p>Automation queue</p></div></div>
+            <div class="console"><div>[TASK] No delegated tasks.</div><div>[TASK] No autonomous review running.</div><div>[TASK] No simulation summary attached.</div></div>
+          </section>
+        </main>
+      </div>
+      <footer class="dock">
+        <a class="dock-item" href="./index.html">Dashboard</a>
+        <a class="dock-item" href="./schematic.html">Schematic</a>
+        <a class="dock-item" href="./breadboard.html">Breadboard</a>
+        <a class="dock-item" href="./pcb-layout.html">PCB Layout</a>
+        <a class="dock-item" href="./simulation.html">Simulation</a>
+        <a class="dock-item" href="./telemetry.html">Telemetry</a>
+        <a class="dock-item" href="./robotics.html">Robotics</a>
+        <a class="dock-item" href="./iot.html">IoT</a>
+        <a class="dock-item" href="./code.html">Code</a>
+        <a class="dock-item active" href="./copilot.html">AI Copilot</a>
+      </footer>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

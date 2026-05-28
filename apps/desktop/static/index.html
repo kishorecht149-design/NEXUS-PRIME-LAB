@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXUS LAB</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <img class="brand-image" src="./assets/nexus-logo.png" alt="NEXUS logo" />
+        </div>
+
+        <nav class="worktabs">
+          <a class="tab active" href="./index.html">Dashboard</a>
+          <a class="tab" href="./schematic.html">Schematic</a>
+          <a class="tab" href="./breadboard.html">Breadboard</a>
+          <a class="tab" href="./pcb-layout.html">PCB Layout</a>
+          <a class="tab" href="./code.html">Code</a>
+          <a class="tab" href="./simulation.html">Simulation</a>
+          <a class="tab" href="./telemetry.html">Telemetry</a>
+          <a class="tab" href="./robotics.html">Robotics</a>
+          <a class="tab" href="./iot.html">IoT</a>
+          <a class="tab" href="./copilot.html">AI Copilot</a>
+        </nav>
+
+        <div class="status-group">
+          <button class="run-button">Run</button>
+          <div class="run-status">
+            <span class="dot"></span>
+            Runtime Ready
+          </div>
+        </div>
+      </header>
+
+      <div class="workspace">
+        <aside class="left-rail">
+          <div class="rail-brand">
+            <img class="rail-brand-image" src="./assets/nexus-logo.png" alt="NEXUS mark" />
+          </div>
+          <a class="rail-item active" href="./index.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg></span><span>Home</span></a>
+          <a class="rail-item" href="./index.html#projects"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h10"/><path d="M18 16v4M16 18h4"/></svg></span><span>Projects</span></a>
+          <a class="rail-item" href="./schematic.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16v14H4z"/><path d="M9 5v14M4 10h16"/></svg></span><span>Explorer</span></a>
+          <a class="rail-item" href="./schematic.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span>Components</span></a>
+          <a class="rail-item" href="./code.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="m8 7 4-3 4 3"/><path d="M8 7v10h8V7"/><path d="M10 11h4M10 14h4"/></svg></span><span>Firmware</span></a>
+          <a class="rail-item" href="./simulation.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 18h4l3-8 4 6 2-4h3"/><path d="M4 6h16"/></svg></span><span>Simulation</span></a>
+          <a class="rail-item" href="./telemetry.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 12h3l2-6 4 12 2-6h7"/></svg></span><span>Telemetry</span></a>
+          <a class="rail-item" href="./robotics.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="7" r="2.5"/><path d="M7 20v-5l2.5-2 2.5 2 2.5-2L17 15v5"/><path d="M4 11h4M16 11h4"/></svg></span><span>Robotics</span></a>
+          <a class="rail-item" href="./iot.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><path d="m5 5 2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></span><span>IoT Hub</span></a>
+          <a class="rail-item" href="./copilot.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 14.8 8.6 21 9.3l-4.6 4 1.4 6-5.8-3.3-5.8 3.3 1.4-6-4.6-4 6.2-.7z"/></svg></span><span>AI Copilot</span></a>
+          <a class="rail-item" href="./index.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M10 4H4v6h6zM20 4h-6v6h6zM10 14H4v6h6zM20 14h-6v6h6z"/></svg></span><span>Plugins</span></a>
+          <a class="rail-item" href="./index.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></span><span>Settings</span></a>
+        </aside>
+
+        <main class="canvas dashboard-grid">
+          <section class="panel hero-panel">
+            <div class="panel-header">
+              <div>
+                <h3>Project Navigator</h3>
+                <p>Workspace tree</p>
+              </div>
+            </div>
+            <div class="searchbar">Open project, board, or workspace...</div>
+            <div class="tree">
+              <div class="tree-row active"><strong>Lab Systems</strong><span>Workspace</span></div>
+              <div class="tree-row"><strong>Robot Controller</strong><span>Project</span></div>
+              <div class="tree-row"><strong>Industrial Sensor Node</strong><span>Project</span></div>
+              <div class="tree-row"><strong>Telemetry Bench</strong><span>Workspace</span></div>
+              <div class="tree-row"><strong>Motor Drive Validation</strong><span>Session</span></div>
+              <div class="tree-row"><strong>PCB Rev-B</strong><span>Board</span></div>
+              <div class="tree-row"><strong>Firmware Targets</strong><span>Group</span></div>
+              <div class="tree-row"><strong>Shared Components</strong><span>Library</span></div>
+            </div>
+            <div class="toolstrip">
+              <span class="status-chip">Workspace: Active</span>
+              <span class="status-chip">Target: None</span>
+            </div>
+          </section>
+
+          <section class="panel workspace-panel">
+            <div class="panel-header">
+              <div>
+                <h3>Workspace Manager</h3>
+                <p>Module routing</p>
+              </div>
+            </div>
+            <div class="status-strip">
+              <span class="status-chip">Project: Robot Controller</span>
+              <span class="status-chip">Revision: Rev-B</span>
+              <span class="status-chip">Branch: main</span>
+              <span class="spacer"></span>
+              <span class="status-chip">Runtime: Idle</span>
+            </div>
+            <div class="workspace-list-heading">
+              <span>Workspace</span>
+              <span>State</span>
+              <span>Open</span>
+            </div>
+            <div class="workspace-list">
+              <a class="workspace-row active" href="./schematic.html"><strong>Schematic Capture</strong><span>Ready</span><span>Open</span></a>
+              <a class="workspace-row" href="./breadboard.html"><strong>Breadboard Assembly</strong><span>Ready</span><span>Open</span></a>
+              <a class="workspace-row" href="./pcb-layout.html"><strong>PCB Layout</strong><span>Ready</span><span>Open</span></a>
+              <a class="workspace-row" href="./simulation.html"><strong>Simulation Runtime</strong><span>Idle</span><span>Open</span></a>
+              <a class="workspace-row" href="./telemetry.html"><strong>Telemetry Acquisition</strong><span>Standby</span><span>Open</span></a>
+              <a class="workspace-row" href="./code.html"><strong>Firmware Build</strong><span>Standby</span><span>Open</span></a>
+              <a class="workspace-row" href="./robotics.html"><strong>Robotics Control</strong><span>Idle</span><span>Open</span></a>
+              <a class="workspace-row" href="./iot.html"><strong>IoT Network</strong><span>Idle</span><span>Open</span></a>
+              <a class="workspace-row" href="./copilot.html"><strong>Engineering Copilot</strong><span>Ready</span><span>Open</span></a>
+            </div>
+          </section>
+
+          <section class="panel inspector-panel">
+            <div class="panel-header">
+              <div>
+                <h3>Selection Inspector</h3>
+                <p>Project properties</p>
+              </div>
+            </div>
+            <div class="property-grid">
+              <div class="property-row"><span>Name</span><strong>Robot Controller</strong></div>
+              <div class="property-row"><span>Workspace</span><strong>Lab Systems</strong></div>
+              <div class="property-row"><span>Board</span><strong>Rev-B</strong></div>
+              <div class="property-row"><span>MCU</span><strong>ESP32 DevKit V1</strong></div>
+              <div class="property-row"><span>Simulation</span><strong>Detached</strong></div>
+              <div class="property-row"><span>Telemetry</span><strong>No source</strong></div>
+              <div class="property-row"><span>Run Target</span><strong>Not selected</strong></div>
+            </div>
+          </section>
+
+          <section id="projects" class="panel modules-panel">
+            <div class="panel-header">
+              <div>
+                <h3>Activity Timeline</h3>
+                <p>Recent operations</p>
+              </div>
+            </div>
+            <div class="timeline-heading">
+              <span>Time</span>
+              <span>Operation</span>
+              <span>Status</span>
+            </div>
+            <div class="timeline">
+              <div class="timeline-row"><span>14:22:31</span><span>Workspace opened</span><span>Complete</span></div>
+              <div class="timeline-row"><span>14:23:04</span><span>Schematic editor prepared</span><span>Ready</span></div>
+              <div class="timeline-row"><span>14:23:11</span><span>Board data synchronized</span><span>Ready</span></div>
+              <div class="timeline-row"><span>14:23:27</span><span>Acquisition device scan</span><span>Waiting</span></div>
+              <div class="timeline-row"><span>14:23:41</span><span>Firmware target selection</span><span>Pending</span></div>
+            </div>
+          </section>
+        </main>
+      </div>
+
+      <footer class="dock">
+        <a class="dock-item active" href="./index.html">Dashboard</a>
+        <a class="dock-item" href="./schematic.html">Schematic</a>
+        <a class="dock-item" href="./breadboard.html">Breadboard</a>
+        <a class="dock-item" href="./pcb-layout.html">PCB Layout</a>
+        <a class="dock-item" href="./simulation.html">Simulation</a>
+        <a class="dock-item" href="./telemetry.html">Telemetry</a>
+        <a class="dock-item" href="./robotics.html">Robotics</a>
+        <a class="dock-item" href="./iot.html">IoT</a>
+        <a class="dock-item" href="./code.html">Code</a>
+        <a class="dock-item" href="./copilot.html">AI Copilot</a>
+      </footer>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

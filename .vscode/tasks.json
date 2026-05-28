@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Launch NEXUS Dev Suite",
+      "type": "shell",
+      "command": "pnpm run dev",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "Compile Workspace Assets",
+      "type": "shell",
+      "command": "pnpm run build",
+      "group": "build"
+    }
+  ]
+}

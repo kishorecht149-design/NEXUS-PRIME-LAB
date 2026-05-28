@@ -1,0 +1,36 @@
+{
+  "name": "@nexus/desktop",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "node ./scripts/build-static.mjs",
+    "build:next": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@nexus/design-tokens": "workspace:*",
+    "@nexus/electronics-types": "workspace:*",
+    "@nexus/ipc-client": "workspace:*",
+    "@nexus/types": "workspace:*",
+    "@nexus/ui": "workspace:*",
+    "@tauri-apps/api": "^2.0.0-rc.0",
+    "autoprefixer": "^10.4.19",
+    "immer": "^10.1.1",
+    "lucide-react": "^0.395.0",
+    "next": "^14.2.4",
+    "postcss": "^8.4.38",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^3.4.4",
+    "zustand": "^4.5.2"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.11.2",
+    "@types/node": "^20.14.9",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.5.2"
+  }
+}

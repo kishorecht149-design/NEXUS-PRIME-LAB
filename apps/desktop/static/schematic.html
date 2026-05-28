@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXUS LAB • Schematic</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand"><img class="brand-image" src="./assets/nexus-logo.png" alt="NEXUS logo" /></div>
+        <nav class="worktabs">
+          <a class="tab" href="./index.html">Dashboard</a>
+          <a class="tab active" href="./schematic.html">Schematic</a>
+          <a class="tab" href="./breadboard.html">Breadboard</a>
+          <a class="tab" href="./pcb-layout.html">PCB Layout</a>
+          <a class="tab" href="./code.html">Code</a>
+          <a class="tab" href="./simulation.html">Simulation</a>
+          <a class="tab" href="./telemetry.html">Telemetry</a>
+          <a class="tab" href="./robotics.html">Robotics</a>
+          <a class="tab" href="./iot.html">IoT</a>
+          <a class="tab" href="./copilot.html">AI Copilot</a>
+        </nav>
+        <div class="status-group"><button class="run-button" id="run-erc-button">Run ERC</button><div class="run-status" id="schematic-run-status"><span class="dot"></span>Editor Ready</div></div>
+      </header>
+      <div class="workspace">
+        <aside class="left-rail">
+          <div class="rail-brand"><img class="rail-brand-image" src="./assets/nexus-logo.png" alt="NEXUS mark" /></div>
+          <a class="rail-item" href="./index.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg></span><span>Home</span></a>
+          <a class="rail-item active" href="./schematic.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16v14H4z"/><path d="M9 5v14M4 10h16"/></svg></span><span>Schematic</span></a>
+          <a class="rail-item" href="./breadboard.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span>Breadboard</span></a>
+          <a class="rail-item" href="./pcb-layout.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M5 5h14v14H5z"/><path d="M8 8h2v2H8zM14 8h2v2h-2zM8 14h2v2H8zM14 14h2v2h-2z"/></svg></span><span>PCB</span></a>
+        </aside>
+        <main class="canvas focused-grid">
+          <section class="panel explorer-panel">
+            <div class="panel-header"><div><h3>Component Explorer</h3><p>Library workspace</p></div></div>
+            <div class="searchbar">Search components...</div>
+            <div class="toolstrip"><span class="status-chip">Library: IEC</span><span class="status-chip">Filter: MCU</span><span class="status-chip">Pins: Any</span></div>
+            <div class="list">
+              <div class="list-row"><span>Controllers</span><span>Library</span></div>
+              <div class="list-row"><span>Microcontrollers</span><span>Library</span></div>
+              <div class="list-row"><span>Sensors</span><span>Library</span></div>
+              <div class="list-row"><span>Actuators</span><span>Library</span></div>
+              <div class="list-row"><span>Communication</span><span>Library</span></div>
+              <div class="list-row"><span>Power</span><span>Library</span></div>
+            </div>
+          </section>
+          <section class="panel main-work-panel">
+            <div class="panel-header"><div><h3>Schematic Editor</h3><p>Focused capture workspace</p></div><div class="panel-pills"><span class="pill active">Schematic</span><span class="pill">Visual</span></div></div>
+            <div class="toolstrip"><span class="status-chip">Grid: 50 mil</span><span class="status-chip">Snap: On</span><span class="status-chip">Sheet: 1/1</span><span class="status-chip">Cursor: X 3.200 Y 1.450</span></div>
+            <div class="toolstrip schematic-actions">
+              <button class="action-button" id="inject-output-conflict">Inject Output Conflict</button>
+              <button class="action-button" id="inject-short-circuit">Inject Power Short</button>
+              <button class="action-button" id="float-servo-net">Float Servo Net</button>
+              <button class="action-button" id="repair-schematic">Repair All</button>
+            </div>
+            <div class="schematic-grid full">
+              <div class="chip chip-a" data-component-id="U4">U4<br /><span>MPU6050</span></div>
+              <div class="chip chip-b" data-component-id="U3">U3<br /><span>ESP32</span></div>
+              <div class="chip chip-c" data-component-id="U6">U6<br /><span>L298N</span></div>
+              <div class="chip chip-d" data-component-id="U7">U7<br /><span>SERVO</span></div>
+              <div class="chip chip-e" data-component-id="U5">U5<br /><span>HC-SR04</span></div>
+              <svg viewBox="0 0 900 420" class="schematic-lines">
+                <path d="M124 132 H278 V104 H394" />
+                <path d="M122 188 H302 V210 H494" class="orange" />
+                <path d="M120 248 H260 V292 H420 V332 H640" class="green" />
+                <path d="M442 120 H565 V136 H640 V168 H745" class="pink" />
+                <path d="M438 250 H594 V224 H740" class="blue" />
+                <path d="M210 290 H316 V80 H318" class="red" />
+              </svg>
+            </div>
+          </section>
+          <section class="panel inspector-panel">
+            <div class="panel-header"><div><h3>Inspector</h3><p>Selection context</p></div></div>
+            <div class="property-grid">
+              <div class="property-row active"><span>Device</span><strong>ESP32 DevKit V1</strong></div>
+              <div class="property-row"><span>Reference</span><strong>U1</strong></div>
+              <div class="property-row"><span>Library</span><strong>controllers/espressif</strong></div>
+            </div>
+            <div class="inspector-list">
+              <div class="inspector-row"><span>Footprint</span><strong>Unassigned</strong></div>
+              <div class="inspector-row"><span>Value</span><strong>Editable</strong></div>
+              <div class="inspector-row"><span>Pins</span><strong>Mapped</strong></div>
+              <div class="inspector-row"><span>Rules</span><strong>Live ERC</strong></div>
+            </div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>Net Explorer</h3><p>Live schematic nets</p></div></div>
+            <div class="tree" id="schematic-net-tree">
+              <div class="tree-row active"><strong>Loading nets...</strong><span>Pending</span></div>
+            </div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>ERC Results</h3><p>Live validation events</p></div></div>
+            <div class="console" id="schematic-erc-console">
+              <div>[ERC] Waiting for first analysis run.</div>
+            </div>
+          </section>
+        </main>
+      </div>
+      <footer class="dock">
+        <a class="dock-item" href="./index.html">Dashboard</a>
+        <a class="dock-item active" href="./schematic.html">Schematic</a>
+        <a class="dock-item" href="./breadboard.html">Breadboard</a>
+        <a class="dock-item" href="./pcb-layout.html">PCB Layout</a>
+        <a class="dock-item" href="./simulation.html">Simulation</a>
+        <a class="dock-item" href="./telemetry.html">Telemetry</a>
+        <a class="dock-item" href="./robotics.html">Robotics</a>
+        <a class="dock-item" href="./iot.html">IoT</a>
+        <a class="dock-item" href="./code.html">Code</a>
+        <a class="dock-item" href="./copilot.html">AI Copilot</a>
+      </footer>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

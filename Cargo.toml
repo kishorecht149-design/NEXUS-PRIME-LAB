@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "apps/desktop/src-tauri",
+    "crates/circuit-solver",
+    "crates/engineering-core"
+]
+resolver = "2"

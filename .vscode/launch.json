@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Debug Tauri Backend (Rust)",
+      "cargo": {
+        "args": [
+          "build",
+          "--manifest-path=apps/desktop/src-tauri/Cargo.toml"
+        ],
+        "filter": {
+          "name": "nexus-desktop-app",
+          "kind": "bin"
+        }
+      },
+      "args": [],
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug Frontend Dev Server (Next.js)",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": [
+        "--filter",
+        "@nexus/desktop",
+        "dev"
+      ],
+      "port": 3000,
+      "cwd": "${workspaceFolder}/apps/desktop"
+    }
+  ]
+}

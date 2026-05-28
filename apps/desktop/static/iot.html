@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXUS LAB • IoT</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand"><img class="brand-image" src="./assets/nexus-logo.png" alt="NEXUS logo" /></div>
+        <nav class="worktabs">
+          <a class="tab" href="./index.html">Dashboard</a>
+          <a class="tab" href="./schematic.html">Schematic</a>
+          <a class="tab" href="./breadboard.html">Breadboard</a>
+          <a class="tab" href="./pcb-layout.html">PCB Layout</a>
+          <a class="tab" href="./code.html">Code</a>
+          <a class="tab" href="./simulation.html">Simulation</a>
+          <a class="tab" href="./telemetry.html">Telemetry</a>
+          <a class="tab" href="./robotics.html">Robotics</a>
+          <a class="tab active" href="./iot.html">IoT</a>
+          <a class="tab" href="./copilot.html">AI Copilot</a>
+        </nav>
+        <div class="status-group"><button class="run-button">Scan</button><div class="run-status"><span class="dot"></span>Fabric Ready</div></div>
+      </header>
+      <div class="workspace">
+        <aside class="left-rail">
+          <div class="rail-brand"><img class="rail-brand-image" src="./assets/nexus-logo.png" alt="NEXUS mark" /></div>
+          <a class="rail-item" href="./index.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg></span><span>Home</span></a>
+          <a class="rail-item active" href="./iot.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><path d="m5 5 2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></span><span>IoT Hub</span></a>
+          <a class="rail-item" href="./telemetry.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 12h3l2-6 4 12 2-6h7"/></svg></span><span>Telemetry</span></a>
+          <a class="rail-item" href="./copilot.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 14.8 8.6 21 9.3l-4.6 4 1.4 6-5.8-3.3-5.8 3.3 1.4-6-4.6-4 6.2-.7z"/></svg></span><span>Copilot</span></a>
+        </aside>
+        <main class="canvas focused-grid">
+          <section class="panel main-work-panel span-two">
+            <div class="panel-header"><div><h3>IoT Fabric</h3><p>Network and edge orchestration workspace</p></div></div>
+            <div class="toolstrip"><span class="status-chip">Broker: Detached</span><span class="status-chip">Discovery: Idle</span><span class="status-chip">Time Sync: Unknown</span><span class="status-chip">Topology: 5 Nodes</span></div>
+            <div class="network-stage">
+              <div class="network-node center">Gateway</div>
+              <div class="network-node left-top">Node</div>
+              <div class="network-node left-bottom">Node</div>
+              <div class="network-node right-top">Node</div>
+              <div class="network-node right-bottom">Node</div>
+              <svg viewBox="0 0 800 420" class="network-lines">
+                <path d="M400 200 L200 110" />
+                <path d="M400 200 L180 300" />
+                <path d="M400 200 L620 120" />
+                <path d="M400 200 L650 300" />
+              </svg>
+            </div>
+          </section>
+          <section class="panel inspector-panel">
+            <div class="panel-header"><div><h3>Bus Inspector</h3><p>Protocol surface</p></div></div>
+            <div class="property-grid">
+              <div class="property-row active"><span>Gateway</span><strong>gateway-01</strong></div>
+              <div class="property-row"><span>IP</span><strong>Unassigned</strong></div>
+              <div class="property-row"><span>Clock</span><strong>Unsynchronized</strong></div>
+            </div>
+            <div class="inspector-list">
+              <div class="inspector-row"><span>MQTT</span><strong>Idle</strong></div>
+              <div class="inspector-row"><span>CAN</span><strong>Idle</strong></div>
+              <div class="inspector-row"><span>BLE</span><strong>Idle</strong></div>
+              <div class="inspector-row"><span>LoRa</span><strong>Idle</strong></div>
+            </div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>Traffic Log</h3><p>Message flow</p></div></div>
+            <div class="console"><div>[BUS] No broker connection.</div><div>[DISCOVERY] No device discovery running.</div><div>[SYNC] No heartbeat cadence observed.</div></div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>Edge Actions</h3><p>Automation state</p></div></div>
+            <div class="console"><div>[EDGE] No edge deployment staged.</div><div>[EDGE] No orchestration job queued.</div><div>[EDGE] No OTA package signed.</div></div>
+          </section>
+        </main>
+      </div>
+      <footer class="dock">
+        <a class="dock-item" href="./index.html">Dashboard</a>
+        <a class="dock-item" href="./schematic.html">Schematic</a>
+        <a class="dock-item" href="./breadboard.html">Breadboard</a>
+        <a class="dock-item" href="./pcb-layout.html">PCB Layout</a>
+        <a class="dock-item" href="./simulation.html">Simulation</a>
+        <a class="dock-item" href="./telemetry.html">Telemetry</a>
+        <a class="dock-item" href="./robotics.html">Robotics</a>
+        <a class="dock-item active" href="./iot.html">IoT</a>
+        <a class="dock-item" href="./code.html">Code</a>
+        <a class="dock-item" href="./copilot.html">AI Copilot</a>
+      </footer>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

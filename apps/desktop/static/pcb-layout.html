@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXUS LAB • PCB Layout</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand"><img class="brand-image" src="./assets/nexus-logo.png" alt="NEXUS logo" /></div>
+        <nav class="worktabs">
+          <a class="tab" href="./index.html">Dashboard</a>
+          <a class="tab" href="./schematic.html">Schematic</a>
+          <a class="tab" href="./breadboard.html">Breadboard</a>
+          <a class="tab active" href="./pcb-layout.html">PCB Layout</a>
+          <a class="tab" href="./code.html">Code</a>
+          <a class="tab" href="./simulation.html">Simulation</a>
+          <a class="tab" href="./telemetry.html">Telemetry</a>
+          <a class="tab" href="./robotics.html">Robotics</a>
+          <a class="tab" href="./iot.html">IoT</a>
+          <a class="tab" href="./copilot.html">AI Copilot</a>
+        </nav>
+        <div class="status-group"><button class="run-button" id="run-drc-button">Run DRC</button><div class="run-status" id="pcb-run-status"><span class="dot"></span>Board Ready</div></div>
+      </header>
+      <div class="workspace">
+        <aside class="left-rail">
+          <div class="rail-brand"><img class="rail-brand-image" src="./assets/nexus-logo.png" alt="NEXUS mark" /></div>
+          <a class="rail-item" href="./index.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg></span><span>Home</span></a>
+          <a class="rail-item" href="./schematic.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16v14H4z"/><path d="M9 5v14M4 10h16"/></svg></span><span>Schematic</span></a>
+          <a class="rail-item" href="./breadboard.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span>Breadboard</span></a>
+          <a class="rail-item active" href="./pcb-layout.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M5 5h14v14H5z"/><path d="M8 8h2v2H8zM14 8h2v2h-2zM8 14h2v2H8zM14 14h2v2h-2z"/></svg></span><span>PCB</span></a>
+        </aside>
+        <main class="canvas focused-grid">
+          <section class="panel explorer-panel">
+            <div class="panel-header"><div><h3>Layer Stack</h3><p>Board setup</p></div></div>
+            <div class="toolstrip"><span class="status-chip">Stackup: 2 Layer</span><span class="status-chip">Units: mm</span></div>
+            <div class="list">
+              <div class="list-row"><span>Top Layer</span><span>Visible</span></div>
+              <div class="list-row"><span>Bottom Layer</span><span>Visible</span></div>
+              <div class="list-row"><span>Top Silkscreen</span><span>Visible</span></div>
+              <div class="list-row"><span>Board Outline</span><span>Visible</span></div>
+            </div>
+          </section>
+          <section class="panel main-work-panel">
+            <div class="panel-header"><div><h3>PCB Layout</h3><p>Focused routing workspace</p></div></div>
+            <div class="toolstrip"><span class="status-chip">Grid: 0.25 mm</span><span class="status-chip">Track: 0.25 mm</span><span class="status-chip">Via: 0.60 / 0.30</span><span class="status-chip">Active: Top</span></div>
+            <div class="toolstrip schematic-actions">
+              <button class="action-button" id="pcb-inject-clearance">Inject Clearance Violation</button>
+              <button class="action-button" id="pcb-inject-width">Inject Width Violation</button>
+              <button class="action-button" id="pcb-remove-route">Remove Servo Route</button>
+              <button class="action-button" id="pcb-repair-board">Repair Board</button>
+            </div>
+            <div class="pcb-scene full">
+              <div class="pcb-outline"></div>
+              <svg viewBox="0 0 600 420" class="pcb-traces">
+                <path data-trace-id="T1" d="M60 60 H200 V110 H260 V80 H340 V140 H500" />
+                <path data-trace-id="T2" d="M80 300 H220 V220 H320 V300 H520" class="blue" />
+                <path data-trace-id="T3" d="M100 100 V200 H160 V320" />
+                <path data-trace-id="T4" d="M340 120 V210 H420 V260 H500" class="blue" />
+                <path data-trace-id="T5" d="M210 170 H290 V230 H360" />
+                <path data-trace-id="T6" d="M220 320 V280 H420 V200" class="blue" />
+              </svg>
+            </div>
+          </section>
+          <section class="panel inspector-panel">
+            <div class="panel-header"><div><h3>Board Inspector</h3><p>Routing context</p></div></div>
+            <div class="property-grid">
+              <div class="property-row active"><span>Net</span><strong>Motor_PWM_A</strong></div>
+              <div class="property-row"><span>Class</span><strong>Signal</strong></div>
+              <div class="property-row"><span>Clearance</span><strong>0.20 mm</strong></div>
+            </div>
+            <div class="inspector-list">
+              <div class="inspector-row"><span>Trace Width</span><strong>Rule Driven</strong></div>
+              <div class="inspector-row"><span>Via Style</span><strong>Default</strong></div>
+              <div class="inspector-row"><span>DRC</span><strong>Standby</strong></div>
+              <div class="inspector-row"><span>Copper Pour</span><strong>Not Filled</strong></div>
+            </div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>Board Nets</h3><p>Live routed nets</p></div></div>
+            <div class="tree" id="pcb-net-tree">
+              <div class="tree-row active"><strong>Loading board nets...</strong><span>Pending</span></div>
+            </div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>DRC Results</h3><p>Live layout validation</p></div></div>
+            <div class="console" id="pcb-drc-console"><div>[DRC] Waiting for first analysis run.</div></div>
+          </section>
+        </main>
+      </div>
+      <footer class="dock">
+        <a class="dock-item" href="./index.html">Dashboard</a>
+        <a class="dock-item" href="./schematic.html">Schematic</a>
+        <a class="dock-item" href="./breadboard.html">Breadboard</a>
+        <a class="dock-item active" href="./pcb-layout.html">PCB Layout</a>
+        <a class="dock-item" href="./simulation.html">Simulation</a>
+        <a class="dock-item" href="./telemetry.html">Telemetry</a>
+        <a class="dock-item" href="./robotics.html">Robotics</a>
+        <a class="dock-item" href="./iot.html">IoT</a>
+        <a class="dock-item" href="./code.html">Code</a>
+        <a class="dock-item" href="./copilot.html">AI Copilot</a>
+      </footer>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

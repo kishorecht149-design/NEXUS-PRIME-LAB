@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXUS LAB • Simulation</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand"><img class="brand-image" src="./assets/nexus-logo.png" alt="NEXUS logo" /></div>
+        <nav class="worktabs">
+          <a class="tab" href="./index.html">Dashboard</a>
+          <a class="tab" href="./schematic.html">Schematic</a>
+          <a class="tab" href="./breadboard.html">Breadboard</a>
+          <a class="tab" href="./pcb-layout.html">PCB Layout</a>
+          <a class="tab" href="./code.html">Code</a>
+          <a class="tab active" href="./simulation.html">Simulation</a>
+          <a class="tab" href="./telemetry.html">Telemetry</a>
+          <a class="tab" href="./robotics.html">Robotics</a>
+          <a class="tab" href="./iot.html">IoT</a>
+          <a class="tab" href="./copilot.html">AI Copilot</a>
+        </nav>
+        <div class="status-group"><button class="run-button">Launch</button><div class="run-status"><span class="dot"></span>Environment Ready</div></div>
+      </header>
+      <div class="workspace">
+        <aside class="left-rail">
+          <div class="rail-brand"><img class="rail-brand-image" src="./assets/nexus-logo.png" alt="NEXUS mark" /></div>
+          <a class="rail-item" href="./index.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg></span><span>Home</span></a>
+          <a class="rail-item active" href="./simulation.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 18h4l3-8 4 6 2-4h3"/><path d="M4 6h16"/></svg></span><span>Simulation</span></a>
+          <a class="rail-item" href="./telemetry.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 12h3l2-6 4 12 2-6h7"/></svg></span><span>Telemetry</span></a>
+          <a class="rail-item" href="./robotics.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="7" r="2.5"/><path d="M7 20v-5l2.5-2 2.5 2 2.5-2L17 15v5"/><path d="M4 11h4M16 11h4"/></svg></span><span>Robotics</span></a>
+        </aside>
+        <main class="canvas focused-grid">
+          <section class="panel main-work-panel span-two">
+            <div class="panel-header"><div><h3>Simulation Environment</h3><p>Dedicated runtime viewport</p></div></div>
+            <div class="toolstrip"><span class="status-chip">dt: 1.0 ms</span><span class="status-chip">Solver: Semi-Implicit Euler</span><span class="status-chip">Gravity: 9.81 m/s^2</span><span class="status-chip">Frames: Idle</span></div>
+            <div class="sim-stage">
+              <div class="sim-grid"></div>
+              <div class="sim-core"></div>
+              <div class="sim-arm arm-a"></div>
+              <div class="sim-arm arm-b"></div>
+              <div class="sim-node node-a"></div>
+              <div class="sim-node node-b"></div>
+              <div class="sim-node node-c"></div>
+            </div>
+          </section>
+          <section class="panel inspector-panel">
+            <div class="panel-header"><div><h3>Environment Controls</h3><p>Session setup</p></div></div>
+            <div class="property-grid">
+              <div class="property-row active"><span>World Frame</span><strong>ENU</strong></div>
+              <div class="property-row"><span>Length Unit</span><strong>m</strong></div>
+              <div class="property-row"><span>Integrator</span><strong>Fixed Step</strong></div>
+            </div>
+            <div class="inspector-list">
+              <div class="inspector-row"><span>Physics</span><strong>Ready</strong></div>
+              <div class="inspector-row"><span>Collision</span><strong>Ready</strong></div>
+              <div class="inspector-row"><span>Sensors</span><strong>Waiting</strong></div>
+              <div class="inspector-row"><span>Actuator Model</span><strong>Detached</strong></div>
+            </div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>Runtime Console</h3><p>Simulation events</p></div></div>
+            <div class="console"><div>[SIM] No active job.</div><div>[SIM] No runtime warnings.</div><div>[SIM] Waiting for model attachment.</div></div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>Scene Assets</h3><p>Loaded systems</p></div></div>
+            <div class="console"><div>[ASSET] No asset pipeline attached.</div><div>[TWIN] No digital twin linked.</div><div>[SENSOR] No ray or lidar model attached.</div></div>
+          </section>
+        </main>
+      </div>
+      <footer class="dock">
+        <a class="dock-item" href="./index.html">Dashboard</a>
+        <a class="dock-item" href="./schematic.html">Schematic</a>
+        <a class="dock-item" href="./breadboard.html">Breadboard</a>
+        <a class="dock-item" href="./pcb-layout.html">PCB Layout</a>
+        <a class="dock-item active" href="./simulation.html">Simulation</a>
+        <a class="dock-item" href="./telemetry.html">Telemetry</a>
+        <a class="dock-item" href="./robotics.html">Robotics</a>
+        <a class="dock-item" href="./iot.html">IoT</a>
+        <a class="dock-item" href="./code.html">Code</a>
+        <a class="dock-item" href="./copilot.html">AI Copilot</a>
+      </footer>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

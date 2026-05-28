@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans:
+      "Space Grotesk", "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --font-mono:
+      "JetBrains Mono", "SFMono-Regular", "SF Mono", Consolas, "Liberation Mono", monospace;
+  }
+}
+
+@layer base {
+  body {
+    background-color: #020408;
+    color: #e2e8f0;
+    font-family: var(--font-sans);
+    user-select: none;
+    overflow: hidden;
+    height: 100vh;
+    width: 100vw;
+    background-image: 
+      radial-gradient(circle at 50% 120%, rgba(11, 19, 43, 0.5) 0%, rgba(2, 4, 8, 0.9) 80%),
+      linear-gradient(to right, rgba(6, 10, 18, 0.4) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(6, 10, 18, 0.4) 1px, transparent 1px);
+    background-size: 100% 100%, 24px 24px, 24px 24px;
+    background-position: center;
+  }
+
+  /* Custom styling for frameless window draggable regions */
+  [data-tauri-drag-region] {
+    cursor: grab;
+  }
+  [data-tauri-drag-region]:active {
+    cursor: grabbing;
+  }
+
+  /* Sleek developer scrollbars */
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-black/40;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-800 rounded hover:bg-slate-700 transition-colors;
+  }
+}
+
+@layer utilities {
+  .glow-cyan-text {
+    text-shadow: 0 0 10px rgba(0, 240, 255, 0.4), 0 0 2px rgba(0, 240, 255, 0.2);
+  }
+  .glow-orange-text {
+    text-shadow: 0 0 10px rgba(255, 107, 0, 0.4), 0 0 2px rgba(255, 107, 0, 0.2);
+  }
+  
+  .tech-border-corner {
+    background: 
+      linear-gradient(to right, #00f0ff 4px, transparent 4px) 0 0,
+      linear-gradient(to bottom, #00f0ff 4px, transparent 4px) 0 0,
+      linear-gradient(to left, #00f0ff 4px, transparent 4px) 100% 0,
+      linear-gradient(to bottom, #00f0ff 4px, transparent 4px) 100% 0,
+      linear-gradient(to right, #00f0ff 4px, transparent 4px) 0 100%,
+      linear-gradient(to top, #00f0ff 4px, transparent 4px) 0 100%,
+      linear-gradient(to left, #00f0ff 4px, transparent 4px) 100% 100%,
+      linear-gradient(to top, #00f0ff 4px, transparent 4px) 100% 100%;
+    background-repeat: no-repeat;
+    background-size: 8px 8px;
+  }
+}

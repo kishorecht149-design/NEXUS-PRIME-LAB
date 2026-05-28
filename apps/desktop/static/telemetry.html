@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXUS LAB • Telemetry</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand"><img class="brand-image" src="./assets/nexus-logo.png" alt="NEXUS logo" /></div>
+        <nav class="worktabs">
+          <a class="tab" href="./index.html">Dashboard</a>
+          <a class="tab" href="./schematic.html">Schematic</a>
+          <a class="tab" href="./breadboard.html">Breadboard</a>
+          <a class="tab" href="./pcb-layout.html">PCB Layout</a>
+          <a class="tab" href="./code.html">Code</a>
+          <a class="tab" href="./simulation.html">Simulation</a>
+          <a class="tab active" href="./telemetry.html">Telemetry</a>
+          <a class="tab" href="./robotics.html">Robotics</a>
+          <a class="tab" href="./iot.html">IoT</a>
+          <a class="tab" href="./copilot.html">AI Copilot</a>
+        </nav>
+        <div class="status-group"><button class="run-button">Arm</button><div class="run-status"><span class="dot"></span>Instrument Ready</div></div>
+      </header>
+      <div class="workspace">
+        <aside class="left-rail">
+          <div class="rail-brand"><img class="rail-brand-image" src="./assets/nexus-logo.png" alt="NEXUS mark" /></div>
+          <a class="rail-item" href="./index.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg></span><span>Home</span></a>
+          <a class="rail-item active" href="./telemetry.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 12h3l2-6 4 12 2-6h7"/></svg></span><span>Telemetry</span></a>
+          <a class="rail-item" href="./simulation.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 18h4l3-8 4 6 2-4h3"/><path d="M4 6h16"/></svg></span><span>Simulation</span></a>
+          <a class="rail-item" href="./code.html"><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="m8 7 4-3 4 3"/><path d="M8 7v10h8V7"/><path d="M10 11h4M10 14h4"/></svg></span><span>Code</span></a>
+        </aside>
+        <main class="canvas telemetry-grid">
+          <section class="panel scope-panel">
+            <div class="panel-header"><div><h3>Oscilloscope</h3><p>Acquisition viewport</p></div></div>
+            <div class="scope-toolbar"><span>Time/Div: 1.00 ms</span><span>Volt/Div: Awaiting probe</span><span>Trigger: Edge</span><span>Memory: Empty</span></div>
+            <div class="scope-frame">
+              <div class="scope-grid"></div>
+              <svg viewBox="0 0 820 260" class="scope-svg" preserveAspectRatio="none">
+                <g class="scope-axis-labels"><text x="10" y="24">CH1</text><text x="10" y="86">CH2</text><text x="10" y="148">CH3</text><text x="10" y="210">CH4</text></g>
+                <path class="scope-trace ch1" d="M40 52 C58 52 62 28 80 28 C98 28 102 52 120 52 C138 52 142 28 160 28 C178 28 182 52 200 52 C218 52 222 28 240 28 C258 28 262 52 280 52 C298 52 302 28 320 28 C338 28 342 52 360 52 C378 52 382 28 400 28 C418 28 422 52 440 52 C458 52 462 28 480 28 C498 28 502 52 520 52 C538 52 542 28 560 28 C578 28 582 52 600 52 C618 52 622 28 640 28 C658 28 662 52 680 52 C698 52 702 28 720 28 C738 28 742 52 760 52" />
+                <path class="scope-trace ch2" d="M40 108 C62 108 66 128 88 128 C110 128 114 88 136 88 C158 88 162 124 184 124 C206 124 210 96 232 96 C254 96 258 118 280 118 C302 118 306 90 328 90 C350 90 354 126 376 126 C398 126 402 98 424 98 C446 98 450 122 472 122 C494 122 498 94 520 94 C542 94 546 128 568 128 C590 128 594 102 616 102 C638 102 642 120 664 120 C686 120 690 92 712 92 C734 92 738 108 760 108" />
+                <path class="scope-trace ch3" d="M40 168 C72 168 88 156 112 156 C136 156 146 178 170 178 C194 178 208 164 232 164 C256 164 266 186 290 186 C314 186 330 170 354 170 C378 170 390 180 414 180 C438 180 454 162 478 162 C502 162 512 188 536 188 C560 188 574 172 598 172 C622 172 634 182 658 182 C682 182 696 166 720 166 C744 166 752 174 760 174" />
+                <path class="scope-trace ch4" d="M40 228 L88 228 L88 204 L136 204 L136 228 L184 228 L184 204 L232 204 L232 228 L280 228 L280 204 L328 204 L328 228 L376 228 L376 204 L424 204 L424 228 L472 228 L472 204 L520 204 L520 228 L568 228 L568 204 L616 204 L616 228 L664 228 L664 204 L712 204 L712 228 L760 228" />
+              </svg>
+            </div>
+          </section>
+          <section class="panel spectrum-panel">
+            <div class="panel-header"><div><h3>Spectrum Analyzer</h3><p>Frequency domain</p></div></div>
+            <div class="scope-toolbar compact"><span>FFT Window: Hann</span><span>Span: 0 Hz</span><span>Reference: Not armed</span></div>
+            <div class="spectrum-frame">
+              <div class="scope-grid"></div>
+              <svg viewBox="0 0 820 260" class="scope-svg" preserveAspectRatio="none">
+                <path class="spectrum-fill" d="M40 224 L60 224 L72 170 L84 196 L96 152 L108 220 L120 206 L132 114 L144 188 L156 208 L168 96 L180 208 L192 222 L204 168 L216 118 L228 224 L240 214 L252 186 L264 88 L276 154 L288 204 L300 220 L312 176 L324 62 L336 196 L348 220 L360 212 L372 144 L384 174 L396 224 L408 224 L420 198 L432 82 L444 208 L456 224 L468 186 L480 132 L492 224 L504 214 L516 196 L528 110 L540 224 L552 202 L564 124 L576 224 L588 214 L600 144 L612 176 L624 224 L636 216 L648 190 L660 148 L672 220 L684 196 L696 170 L708 210 L720 224 L760 224 L760 240 L40 240 Z" />
+                <path class="spectrum-line" d="M40 224 L60 224 L72 170 L84 196 L96 152 L108 220 L120 206 L132 114 L144 188 L156 208 L168 96 L180 208 L192 222 L204 168 L216 118 L228 224 L240 214 L252 186 L264 88 L276 154 L288 204 L300 220 L312 176 L324 62 L336 196 L348 220 L360 212 L372 144 L384 174 L396 224 L408 224 L420 198 L432 82 L444 208 L456 224 L468 186 L480 132 L492 224 L504 214 L516 196 L528 110 L540 224 L552 202 L564 124 L576 224 L588 214 L600 144 L612 176 L624 224 L636 216 L648 190 L660 148 L672 220 L684 196 L696 170 L708 210 L720 224 L760 224" />
+              </svg>
+            </div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>Acquisition Queue</h3><p>Session state</p></div></div>
+            <div class="console"><div>Source manager idle.</div><div>No probe detected on CH1-CH4.</div><div>No replay buffer mounted.</div></div>
+          </section>
+          <section class="panel lower-panel">
+            <div class="panel-header"><div><h3>Measurement Inspector</h3><p>Operator annotations</p></div></div>
+            <div class="console"><div>RMS: Unavailable</div><div>Frequency: Unavailable</div><div>Trigger lock: Pending</div></div>
+          </section>
+        </main>
+      </div>
+      <footer class="dock">
+        <a class="dock-item" href="./index.html">Dashboard</a>
+        <a class="dock-item" href="./schematic.html">Schematic</a>
+        <a class="dock-item" href="./breadboard.html">Breadboard</a>
+        <a class="dock-item" href="./pcb-layout.html">PCB Layout</a>
+        <a class="dock-item" href="./simulation.html">Simulation</a>
+        <a class="dock-item active" href="./telemetry.html">Telemetry</a>
+        <a class="dock-item" href="./robotics.html">Robotics</a>
+        <a class="dock-item" href="./iot.html">IoT</a>
+        <a class="dock-item" href="./code.html">Code</a>
+        <a class="dock-item" href="./copilot.html">AI Copilot</a>
+      </footer>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

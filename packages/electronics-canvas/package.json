@@ -1,0 +1,21 @@
+{
+  "name": "@nexus/electronics-canvas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@nexus/electronics-types": "workspace:*",
+    "@nexus/electronics-visualization": "workspace:*",
+    "react": "^18.3.1",
+    "three": "^0.163.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/three": "^0.163.0",
+    "typescript": "^5.5.2"
+  }
+}
